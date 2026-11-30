@@ -42,3 +42,11 @@
 /* Student cards have no list markers */
 .team-grid>li{list-style:none}
 .team-grid>li::marker{content:""}
+
+/* Alumni photo and profile rows */
+.alumni-list{list-style:none;padding:0;margin:18px 0 36px}
+.alumni-list>li{list-style:none;margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.alumni-entry{align-items:center;min-height:84px}
+.alumni-photo{width:68px;height:84px;object-fit:cover;object-position:center 25%}
+.alumni-text-only{padding-left:84px;min-height:0}
+@media(max-width:520px){.alumni-entry{gap:12px}.alumni-text-only{padding-left:80px}}
