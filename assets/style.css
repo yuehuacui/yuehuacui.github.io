@@ -19,3 +19,20 @@
 
 /* Homepage paragraph spacing */
 .home-page main p{margin-bottom:10px}
+
+/* Current student photo cards */
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:22px 0 42px}
+.team-card{margin:0;padding:22px 16px 24px;text-align:center;border:1px solid #f2f4f3;border-radius:12px;box-shadow:0 4px 18px rgba(24,79,67,.065);background:#fff;min-width:0}
+.team-photo{display:block;width:100%;max-width:170px;height:auto;aspect-ratio:17/21;object-fit:cover;object-position:center 20%;border-radius:7px;margin:0 auto 16px}
+.team-card h3{font-size:18px;line-height:1.45;color:var(--green);margin:0 0 10px}
+.team-card h3 a{color:inherit;text-decoration:none}
+.team-card h3 a:hover{text-decoration:underline}
+.team-card .team-years{font-size:15px;color:var(--muted);margin:0}
+.team-card .team-advising{font-size:13px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.team-photo-placeholder{display:flex;align-items:center;justify-content:center;background:#eef3f1;color:#6b8179;font-size:42px;font-weight:600}
+@media(max-width:1100px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:520px){.team-grid{grid-template-columns:1fr}.team-card{padding:24px 20px}}
+
+/* Alumni portrait */
+.alumni-entry{display:flex;gap:16px;align-items:center}
+.alumni-photo{flex:0 0 68px;object-fit:cover;object-position:center 20%;border-radius:5px}
